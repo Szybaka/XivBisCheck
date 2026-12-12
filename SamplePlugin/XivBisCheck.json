@@ -1,0 +1,10 @@
+{
+  "Author": "TwojNick",
+  "Name": "BiS Check",
+  "InternalName": "XivBisCheck",
+  "Punchline": "Sprawdza, czy masz BiS z xivgear w inventory, armory i u retainerów.",
+  "Description": "Wklej link z xivgear.app. Plugin przeskanuje założone itemy, ekwipunek, armory chest, saddlebag i zapamiętanych retainerów, pokaże brakujące itemy oraz alternatywy równoważne po ilvl sync.",
+  "Tags": ["gear", "bis", "xivgear", "utility"],
+  "RepoUrl": "",
+  "ApplicableVersion": "any"
+}
